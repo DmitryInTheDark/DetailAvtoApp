@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.detailsavtoapp.ui.splash.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash">
+
+        <action
+            android:id="@+id/action_splash_to_login"
+            app:destination="@id/loginFragment" />
+
+        <action
+            android:id="@+id/action_splash_to_home"
+            app:destination="@id/homeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.detailsavtoapp.ui.login.LoginFragment"
+        android:label="Авторизация"
+        tools:layout="@layout/fragment_login">
+
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.detailsavtoapp.ui.register.RegisterFragment"
+        android:label="Регистрация"
+        tools:layout="@layout/fragment_register" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.detailsavtoapp.ui.home.HomeFragment"
+        android:label="Главная"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/catalogFragment"
+        android:name="com.example.detailsavtoapp.ui.catalog.CatalogFragment"
+        android:label="@string/catalog_title"
+        tools:layout="@layout/fragment_catalog" />
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.example.detailsavtoapp.ui.cart.CartFragment"
+        android:label="@string/cart_title"
+        tools:layout="@layout/fragment_cart" />
+
+    <fragment
+        android:id="@+id/userOrdersFragment"
+        android:name="com.example.detailsavtoapp.ui.user.UserOrdersFragment"
+        android:label="@string/orders_title"
+        tools:layout="@layout/fragment_user_orders" />
+
+    <fragment
+        android:id="@+id/userProfileFragment"
+        android:name="com.example.detailsavtoapp.ui.user.UserProfileFragment"
+        android:label="@string/profile_title"
+        tools:layout="@layout/fragment_user_profile" />
+
+    <fragment
+        android:id="@+id/shopProfileFragment"
+        android:name="com.example.detailsavtoapp.ui.shop.ShopProfileFragment"
+        android:label="@string/shop_profile_title"
+        tools:layout="@layout/fragment_shop_profile" />
+
+    <fragment
+        android:id="@+id/shopProductsFragment"
+        android:name="com.example.detailsavtoapp.ui.shop.ShopProductsFragment"
+        android:label="@string/shop_products_title"
+        tools:layout="@layout/fragment_shop_products" />
+
+    <fragment
+        android:id="@+id/shopOrdersFragment"
+        android:name="com.example.detailsavtoapp.ui.shop.ShopOrdersFragment"
+        android:label="@string/shop_orders_title"
+        tools:layout="@layout/fragment_shop_orders" />
+</navigation>

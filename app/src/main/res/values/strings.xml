@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">DetailsAvtoApp</string>
+    <string name="splash_welcome">Добро пожаловать!</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Здравствуйте, %1$s</string>
+    <string name="home_role_user">Роль: покупатель</string>
+    <string name="home_role_shop">Роль: продавец (магазин)</string>
+    <string name="home_user_catalog">Каталог запчастей</string>
+    <string name="home_user_orders">Мои заказы</string>
+    <string name="home_user_profile">Профиль</string>
+    <string name="home_shop_orders">Заказы магазина</string>
+    <string name="home_shop_products">Товары магазина</string>
+    <string name="home_shop_profile">Профиль магазина</string>
+    <string name="home_logout">Выйти</string>
+
+    <!-- Catalog / Cart -->
+    <string name="catalog_title">Каталог запчастей</string>
+    <string name="catalog_empty">Список запчастей пуст</string>
+    <string name="catalog_add_to_cart">В корзину</string>
+    <string name="cart_title">Корзина</string>
+    <string name="cart_empty">Корзина пуста</string>
+    <string name="cart_total">Итого: %1$d ₽</string>
+    <string name="cart_order">Оформить заказ</string>
+    <string name="cart_contact_name">Контактное имя</string>
+    <string name="cart_contact_phone">Контактный телефон</string>
+    <string name="cart_delivery_method">Способ доставки</string>
+    <string name="cart_order_success">Заказ успешно оформлен</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_name">Имя</string>
+    <string name="profile_phone">Телефон</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_save">Сохранить</string>
+
+    <!-- Orders -->
+    <string name="orders_title">Мои заказы</string>
+    <string name="orders_empty">У вас пока нет заказов</string>
+
+    <!-- Shop -->
+    <string name="shop_profile_title">Профиль магазина</string>
+    <string name="shop_name">Название магазина</string>
+    <string name="shop_address">Адрес</string>
+    <string name="shop_phone">Телефон</string>
+    <string name="shop_description">Описание</string>
+    <string name="shop_save">Сохранить</string>
+    <string name="shop_products_title">Товары магазина</string>
+    <string name="shop_add_product">Добавить товар</string>
+    <string name="shop_products_empty">Нет товаров. Добавьте первый.</string>
+    <string name="shop_product_edit">Редактировать</string>
+    <string name="shop_product_delete">Удалить</string>
+    <string name="shop_product_title">Название</string>
+    <string name="shop_product_brand">Бренд</string>
+    <string name="shop_product_model">Модель</string>
+    <string name="shop_product_category">Категория</string>
+    <string name="shop_product_price">Цена (₽)</string>
+    <string name="shop_product_stock">Остаток</string>
+    <string name="shop_product_photo_url">URL фото</string>
+    <string name="shop_product_section_main">Основные данные</string>
+    <string name="shop_product_section_price">Цена и остаток</string>
+    <string name="shop_product_section_photo">Изображение</string>
+    <string name="shop_product_save">Сохранить</string>
+    <string name="shop_product_delete_confirm">Удалить товар «%1$s»?</string>
+    <string name="shop_orders_title">Заказы магазина</string>
+    <string name="shop_orders_empty">Нет заказов</string>
+    <string name="shop_order_status">Статус: %1$s</string>
+    <string name="shop_order_confirm">Подтвердить</string>
+    <string name="shop_order_complete">Выполнен</string>
+    <string name="shop_order_cancel">Отменить заказ</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_catalog">Каталог</string>
+    <string name="nav_products">Товары</string>
+    <string name="nav_orders">Заказы</string>
+    <string name="nav_profile">Профиль</string>
+</resources>
